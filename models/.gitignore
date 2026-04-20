@@ -1,0 +1,15 @@
+# Ignorera stora/onödiga filer
+random_forest.pkl
+preprocessed.pkl
+history_config1.pkl
+history_config2.pkl
+history_config3.pkl
+mlp_config1.pt
+mlp_config3.pt
+mlp_metrics.pkl
+lgbm_metrics.pkl
+
+# Tillåt dessa trots rot-.gitignore
+!mlp_config2.pt
+!lgbm.pkl
+!api_data.pkl
